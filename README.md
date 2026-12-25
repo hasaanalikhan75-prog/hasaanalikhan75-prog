@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Hasaan Ali 👋
 
-<!--
-**hasaanalikhan75-prog/hasaanalikhan75-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BS Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- 🎓 BS Computer Science Student
+- 💻 Currently learning C++ programming
+- 🧠 Developing problem-solving skills
+- 📚 Exploring software development
+- 🚀 Interested in learning new technologies
+
+## Skills & Tools
+- C++ (Beginner)
+- Microsoft Word
+- Microsoft Excel
+- Microsoft PowerPoint
+- PDF & Document Management
+
+## My Goals
+- Strengthen programming fundamentals
+- Learn Python
+- Build practical projects
+- Improve problem-solving skills
+- Explore software development
+
+## Currently Learning
+C++ Programming
